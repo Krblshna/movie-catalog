@@ -1,0 +1,39 @@
+@use "vars";
+
+body {
+  margin: 0;
+  font-weight: 500;
+  font-size: 16px;
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+  line-height: 20px;
+  font-variant-ligatures: none;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  background-repeat: no-repeat;
+  outline: none;
+}
+
+input {
+  border: none;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+  outline: none;
+  font-variant-ligatures: none;
+}

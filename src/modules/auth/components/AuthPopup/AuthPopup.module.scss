@@ -1,0 +1,30 @@
+.wrap {
+  display: flex;
+  justify-content: end;
+}
+
+.icon {
+  cursor: pointer;
+  user-select: none;
+}
+
+.buttonsWrap {
+  display: flex;
+  gap: 14px;
+  justify-content: end;
+}
+
+.inputsWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 10px;
+}
+
+.registrationWrap {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 10px;
+}

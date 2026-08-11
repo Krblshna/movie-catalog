@@ -1,0 +1,22 @@
+.wrap {
+  display: flex;
+  justify-content: end;
+}
+
+.icon {
+  cursor: pointer;
+  user-select: none;
+}
+
+.buttonsWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+  align-items: end;
+  min-height: 80px;
+}
+
+.button {
+  min-width: 100px;
+}

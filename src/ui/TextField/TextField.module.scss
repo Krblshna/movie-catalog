@@ -1,0 +1,9 @@
+.caption {
+  padding: 8px 4px 0;
+  font-size: 11px;
+  line-height: 13px;
+
+  &.error {
+    color: red;
+  }
+}

@@ -1,0 +1,36 @@
+@use "sass:map";
+
+$grid-breakpoints: (
+  xs: 768px,
+  md: 1024px,
+  lg: 1440px,
+  xl: 1920px,
+);
+
+@mixin media($name, $breakpoints: $grid-breakpoints) {
+  $max: map.get($breakpoints, $name) - 0.02;
+  @if $max {
+    @media (max-width: $max) {
+      @content;
+    }
+  } @else {
+    @content;
+  }
+}
+
+@mixin media-min($name, $breakpoints: $grid-breakpoints) {
+  $max: map.get($breakpoints, $name);
+  @if $max {
+    @media (min-width: $max) {
+      @content;
+    }
+  } @else {
+    @content;
+  }
+}
+
+@mixin pseudo($display: block, $pos: absolute, $content: "") {
+  position: $pos;
+  display: $display;
+  content: $content;
+}
